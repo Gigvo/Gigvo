@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Giganius Revo</h1>
+<h1 align="center">Giganius Revo</h1>
 <h3 align="center">Computer Science Student at UGM</h3>
 
 ---
